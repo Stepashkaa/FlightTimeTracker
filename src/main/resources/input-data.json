@@ -1,0 +1,57 @@
+{
+  "specialists": [
+    {
+      "id": 1,
+      "fullName": "Афанасьев Степан Сергеевич",
+      "position": "КВС"
+    },
+    {
+      "id": 2,
+      "fullName": "Лобашов Иван Дмитриевич",
+      "position": "Второй пилот"
+    },
+    {
+      "id": 3,
+      "fullName": "Ярускина Анна Викторовна",
+      "position": "Бортпроводник"
+    }
+  ],
+  "flights": [
+    {
+      "aircraftType": "Airbus A320",
+      "aircraftNumber": "RA-73821",
+      "departureTime": "2020-12-28T08:15:00",
+      "arrivalTime": "2020-12-28T11:45:00",
+      "departureAirport": "Москва",
+      "arrivalAirport": "Сочи",
+      "crewIds": [1, 2, 3]
+    },
+    {
+      "aircraftType": "Airbus A320",
+      "aircraftNumber": "RA-73821",
+      "departureTime": "2021-01-05T09:00:00",
+      "arrivalTime": "2021-01-05T13:30:00",
+      "departureAirport": "Сочи",
+      "arrivalAirport": "Москва",
+      "crewIds": [1, 2, 3]
+    },
+    {
+      "aircraftType": "Boeing 737-800",
+      "aircraftNumber": "RA-45210",
+      "departureTime": "2021-01-06T14:00:00",
+      "arrivalTime": "2021-01-06T19:00:00",
+      "departureAirport": "Москва",
+      "arrivalAirport": "Казань",
+      "crewIds": [1, 2]
+    },
+    {
+      "aircraftType": "Boeing 737-800",
+      "aircraftNumber": "RA-45210",
+      "departureTime": "2021-02-10T07:00:00",
+      "arrivalTime": "2021-02-10T12:20:00",
+      "departureAirport": "Казань",
+      "arrivalAirport": "Санкт-Петербург",
+      "crewIds": [1, 3]
+    }
+  ]
+}
