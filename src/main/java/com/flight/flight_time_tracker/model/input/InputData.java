@@ -3,8 +3,12 @@ package com.flight.flight_time_tracker.model.input;
 import java.util.List;
 
 public class InputData {
+
     private List<Specialist> specialists;
     private List<Flight> flights;
+
+    public InputData() {
+    }
 
     public List<Specialist> getSpecialists() {
         return specialists;

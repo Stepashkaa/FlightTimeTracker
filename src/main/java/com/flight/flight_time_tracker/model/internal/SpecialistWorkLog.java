@@ -3,11 +3,13 @@ package com.flight.flight_time_tracker.model.internal;
 import com.flight.flight_time_tracker.model.input.Specialist;
 
 import java.time.YearMonth;
+import java.util.HashMap;
 import java.util.Map;
 
 public class SpecialistWorkLog {
+
     private Specialist specialist;
-    private Map<YearMonth, MonthlyAccumulation> monthlyData;
+    private Map<YearMonth, MonthlyAccumulation> monthlyData = new HashMap<>();
 
     public SpecialistWorkLog() {
     }

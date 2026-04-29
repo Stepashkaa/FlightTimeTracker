@@ -2,12 +2,14 @@ package com.flight.flight_time_tracker.model.internal;
 
 import java.time.Duration;
 import java.time.LocalDate;
+import java.util.HashMap;
 import java.util.Map;
 
 public class MonthlyAccumulation {
-    private Duration totalDuration;
-    private Map<LocalDate, Duration> dayDurations;
-    private Map<Integer, Duration> weekDurations;
+
+    private Duration totalDuration = Duration.ZERO;
+    private Map<LocalDate, Duration> dayDurations = new HashMap<>();
+    private Map<Integer, Duration> weekDurations = new HashMap<>();
 
     public MonthlyAccumulation() {
     }

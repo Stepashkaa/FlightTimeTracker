@@ -3,10 +3,14 @@ package com.flight.flight_time_tracker.model.output;
 import java.util.List;
 
 public class SpecialistReport {
+
     private long id;
     private String fullName;
     private String position;
     private List<MonthlyReport> months;
+
+    public SpecialistReport() {
+    }
 
     public long getId() {
         return id;

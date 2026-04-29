@@ -4,13 +4,17 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public class Flight {
+
     private String aircraftType;
     private String aircraftNumber;
-    private LocalDateTime  departureTime;
+    private LocalDateTime departureTime;
     private LocalDateTime arrivalTime;
     private String departureAirport;
     private String arrivalAirport;
     private List<Long> crewIds;
+
+    public Flight() {
+    }
 
     public String getAircraftType() {
         return aircraftType;

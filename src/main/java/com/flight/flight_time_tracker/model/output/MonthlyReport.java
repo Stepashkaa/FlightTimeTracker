@@ -1,11 +1,15 @@
 package com.flight.flight_time_tracker.model.output;
 
 public class MonthlyReport {
+
     private String month;
     private double flightTimeHours;
     private boolean monthlyLimitExceeded;
     private boolean weeklyLimitExceeded;
     private boolean dailyLimitExceeded;
+
+    public MonthlyReport() {
+    }
 
     public String getMonth() {
         return month;

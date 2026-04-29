@@ -4,6 +4,7 @@ import java.time.Duration;
 import java.time.LocalDate;
 
 public class FlightSegment {
+
     private LocalDate date;
     private Duration duration;
 
